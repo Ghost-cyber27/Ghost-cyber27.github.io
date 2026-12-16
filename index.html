@@ -1,0 +1,659 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DivisionOne</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="templatemo-621-luminary-style.css" />
+    <!--
+TemplateMo 621 Luminary
+https://templatemo.com/tm-621-luminary
+-->
+  </head>
+  <body>
+    <svg class="grain" width="100%" height="100%">
+      <filter id="n">
+        <feTurbulence
+          type="fractalNoise"
+          baseFrequency="0.65"
+          numOctaves="5"
+          stitchTiles="stitch"
+        />
+        <feColorMatrix type="saturate" values="0" />
+      </filter>
+      <rect width="100%" height="100%" filter="url(#n)" />
+    </svg>
+    <div class="atmosphere"></div>
+
+    <!-- Nav -->
+    <nav class="top-nav" id="topNav">
+      <a href="#" class="nav-brand">Division<span>One</span></a>
+      <ul class="nav-links">
+        <li><a href="#features">Features</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#integrations">Integrations</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a href="#pricing" class="nav-cta">Get Started</a>
+      <button
+        class="nav-toggle"
+        id="navToggle"
+        aria-label="Toggle menu"
+        aria-expanded="false"
+      >
+        <span class="toggle-bar"></span><span class="toggle-bar"></span>
+      </button>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobileMenu">
+      <div class="mobile-menu-inner">
+        <div class="mobile-menu-links">
+          <a href="#" class="mobile-menu-link" data-index="01">Home</a>
+          <a href="#features" class="mobile-menu-link" data-index="02"
+            >Features</a
+          >
+          <a href="#pricing" class="mobile-menu-link" data-index="03"
+            >Pricing</a
+          >
+          <a href="#testimonials" class="mobile-menu-link" data-index="04"
+            >Testimonials</a
+          >
+          <a href="#integrations" class="mobile-menu-link" data-index="05"
+            >Integrations</a
+          >
+          <a href="#faq" class="mobile-menu-link" data-index="06">FAQ</a>
+          <a href="#cta" class="mobile-menu-link" data-index="07"
+            >Get Started</a
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Side Panels -->
+    <nav class="side-panel left" aria-label="Scroll indicators">
+      <span class="side-label">Scroll</span>
+      <div class="side-track">
+        <div class="side-track-fill" id="leftTrack"></div>
+      </div>
+      <div class="side-dot active"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-readout" id="scrollPct">00</div>
+    </nav>
+
+    <nav class="side-panel right" aria-label="Status indicators">
+      <span class="side-label">Status</span>
+      <div class="side-track">
+        <div class="side-track-fill" id="rightTrack"></div>
+      </div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot active"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-dot"></div>
+      <div class="side-readout">LMN</div>
+    </nav>
+
+    <main class="main">
+      <!-- ═══ HERO ═══ -->
+      <section class="hero" id="hero">
+        <div class="hero-grid"></div>
+        <div class="hero-badge">
+          <div class="hero-badge-dot"></div>
+          <span>Now Active</span>
+        </div>
+        <h1>Workflows that<br /><em>think ahead</em></h1>
+        <p class="hero-sub">
+          Division One transforms ideas into powerful digital solutions. We
+          build innovative mobile applications, develop modern web experiences,
+          and strengthen digital security through comprehensive vulnerability
+          assessments. Built for businesses ready to innovate, grow, and stay
+          ahead.
+        </p>
+        <div class="hero-ctas">
+          <a href="#pricing" class="btn-primary">See Services</a>
+          <a href="#features" class="btn-secondary">See How It Works</a>
+        </div>
+        <div class="hero-metrics">
+          <div class="metric">
+            <div class="metric-value">
+              <span class="counter" data-target="99.9" data-decimals="1"
+                >0.0</span
+              ><span>%</span>
+            </div>
+            <div class="metric-label">Uptime SLA</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">
+              <span class="counter" data-target="5" data-decimals="0">0</span
+              ><span>+</span>
+            </div>
+            <div class="metric-label">Teams Active</div>
+          </div>
+          <div class="metric">
+            <div class="metric-value">
+              <span class="counter" data-target="12" data-decimals="0">0</span
+              ><span>ms</span>
+            </div>
+            <div class="metric-label">Avg Latency</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ LOGO TICKER ═══ -->
+      <div class="logo-ticker reveal">
+        <div class="logo-ticker-label">Trusted by forward-thinking teams</div>
+        <div class="ticker-track" id="tickerTrack">
+          <span class="ticker-item">Meridian Labs</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Vertex Capital</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Arcline Systems</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Nova Engineering</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Prism Analytics</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Helix Health</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Stratos AI</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Cobalt Finance</span
+          ><span class="ticker-dot"></span>
+          <!-- Duplicated for seamless loop -->
+          <span class="ticker-item">Meridian Labs</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Vertex Capital</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Arcline Systems</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Nova Engineering</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Prism Analytics</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Helix Health</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Stratos AI</span
+          ><span class="ticker-dot"></span>
+          <span class="ticker-item">Cobalt Finance</span
+          ><span class="ticker-dot"></span>
+        </div>
+      </div>
+
+      <!-- ═══ FEATURES ═══ -->
+      <section class="section" id="features">
+        <div class="feature reveal">
+          <div class="feature-visual">
+            <img
+              src="images/tm-luminary-01.jpg"
+              alt="Intelligent automation dashboard"
+            />
+          </div>
+          <div class="feature-content">
+            <div class="feature-number">01</div>
+            <p class="section-tag">Intelligent Automation</p>
+            <h2 class="section-title">
+              Build workflows in <strong>minutes, not months</strong>
+            </h2>
+            <p class="section-body">
+              Custom-built digital solutions powered by modern technologies,
+              intuitive functionality, and seamless integrations. From mobile
+              applications to web platforms, we engineer solutions that simplify
+              processes and bring your ideas to life.
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reverse reveal">
+          <div class="feature-visual">
+            <img
+              src="images/tm-luminary-02.jpg"
+              alt="Predictive analytics visualization"
+            />
+          </div>
+          <div class="feature-content">
+            <div class="feature-number">02</div>
+            <p class="section-tag">Predictive Insights</p>
+            <h2 class="section-title">
+              See what's coming <strong>before it arrives</strong>
+            </h2>
+            <p class="section-body">
+              Stay ahead of digital threats. We uncover security weaknesses,
+              identify potential risks, and help you take proactive steps to
+              protect your applications, websites, and digital assets..
+            </p>
+          </div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature-visual">
+            <img src="images/tm-luminary-03.jpg" alt="Unified team workspace" />
+          </div>
+          <div class="feature-content">
+            <div class="feature-number">03</div>
+            <p class="section-tag">Unified Workspace</p>
+            <h2 class="section-title">
+              One surface for <strong>everything that matters</strong>
+            </h2>
+            <p class="section-body">
+              Your digital solutions, workflows, and essential tools working
+              together seamlessly. We create connected web and mobile
+              experiences that simplify operations, improve accessibility, and
+              keep everything your business needs within reach.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <div class="silk-divider reveal"></div>
+
+      <!-- ═══ PRICING ═══ -->
+      <section class="section section-center" id="pricing">
+        <p class="section-tag reveal">Simple Pricing</p>
+        <h2 class="section-title reveal reveal-d1">
+          Choose the service that <strong>fits your scale</strong>
+        </h2>
+        <p class="section-body reveal reveal-d2">
+          All fees are listed are workmanship. Excluding infrastructure fees e.g
+          Database, Hosting, e.t.c...
+        </p>
+
+        <div class="pricing-toggle reveal reveal-d3"></div>
+
+        <div class="pricing-grid">
+          <div class="pricing-card reveal reveal-d1">
+            <div class="pricing-badge">Popular</div>
+            <div class="pricing-tier">Mobile Development</div>
+            <div class="pricing-prices">
+              <div class="price-option monthly active">
+                <div>
+                  <div class="price-label">Minimum</div>
+                  <div class="price-option-left">
+                    <span class="price-currency">₦</span>
+                    <span class="price-amount">150K</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="pricing-desc">
+              For cross-platform development (Android/IOS).
+            </p>
+            <ul class="pricing-features">
+              <li>Software proposal with timeline</li>
+              <li>React Native with TypeScript</li>
+              <li>API integration</li>
+              <li>Database implementation</li>
+            </ul>
+            <button onclick="sendMobile()" class="btn-secondary">
+              Contact us
+            </button>
+          </div>
+
+          <div class="pricing-card featured reveal reveal-d2">
+            <div class="pricing-badge">Popular</div>
+            <div class="pricing-tier">Vulnerability Assessment</div>
+            <div class="pricing-prices">
+              <div class="price-option monthly active">
+                <div>
+                  <div class="price-label">Minimum</div>
+                  <div class="price-option-left">
+                    <span class="price-currency">₦</span>
+                    <span class="price-amount">20K</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="pricing-desc">
+              For checking or scanning your website/app for vulnerabilties.
+            </p>
+            <ul class="pricing-features">
+              <li>In-Scope targets</li>
+              <li>Source code scanning for bugs</li>
+              <li>Vulnerabilty scanning</li>
+              <li>Finished report</li>
+            </ul>
+            <button onclick="sendVuln()" class="btn-primary">Contact us</button>
+          </div>
+
+          <div class="pricing-card reveal reveal-d3">
+            <div class="pricing-badge">Popular</div>
+            <div class="pricing-tier">Web Development</div>
+            <div class="pricing-prices">
+              <div class="price-option monthly active">
+                <div>
+                  <div class="price-label">Minimum</div>
+                  <div class="price-option-left">
+                    <span class="price-currency">₦</span>
+                    <span class="price-amount">100K</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <p class="pricing-desc">
+              For businesses seeking custom-built websites with advanced
+              functionality, scalability, and tailored solutions.
+            </p>
+            <ul class="pricing-features">
+              <li>HTML, CSS & JavaScript</li>
+              <li>React Frameworks</li>
+              <li>Responsive Web Design</li>
+              <li>Custom Website Development</li>
+              <li>API Integration & Connectivity</li>
+            </ul>
+            <button onclick="sendWeb()" class="btn-secondary">
+              Contact Us
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <div class="silk-divider reveal"></div>
+
+      <!-- ═══ TESTIMONIALS ═══ -->
+      <section class="section section-center" id="testimonials">
+        <p class="section-tag reveal">What Teams Say</p>
+        <h2 class="section-title reveal reveal-d1">
+          Trusted by teams who <strong>ship faster</strong>
+        </h2>
+
+        <div class="testimonials-grid">
+          <div class="testimonial-card reveal reveal-d1">
+            <p class="testimonial-quote">
+              "DivisionOne delivered multiple digital solutions under one roof,
+              helping us streamline our operations, reduce costs, and improve
+              overall efficiency."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">AA</div>
+              <div>
+                <div class="testimonial-name">Abdullahi Adamu</div>
+                <div class="testimonial-role">
+                  Kaduna State University Student
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal reveal-d2">
+            <p class="testimonial-quote">
+              "DivisionOne helped us identify critical security vulnerabilities
+              before they could become serious threats. Their proactive approach
+              to security has made a significant difference in protecting our
+              digital assets. That's more than an improvement — it's peace of
+              mind."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">TI</div>
+              <div>
+                <div class="testimonial-name">Tehbrick Ibrahim</div>
+                <div class="testimonial-role">CEO, Thrixxy Technologies</div>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-card reveal reveal-d3">
+            <p class="testimonial-quote">
+              "We explored several development partners, but DivisionOne stood
+              out. Their technical expertise, clean code, well-structured
+              solutions, and attention to detail made all the difference. No
+              unnecessary complexity, just technology that works."
+            </p>
+            <div class="testimonial-author">
+              <div class="testimonial-avatar">EO</div>
+              <div>
+                <div class="testimonial-name">Edwin Ogali</div>
+                <div class="testimonial-role">Founder, Edwin Tech</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="silk-divider reveal"></div>
+
+      <!-- ═══ INTEGRATIONS ═══ -->
+      <section class="section section-center" id="integrations">
+        <p class="section-tag reveal">Integrations</p>
+        <h2 class="section-title reveal reveal-d1">
+          Connects with <strong>us on social media</strong>
+        </h2>
+        <p class="section-body reveal reveal-d2">
+          You can reach out to us on this social platforms.
+        </p>
+
+        <div class="integrations-grid reveal reveal-d3">
+          <div class="integration-item">
+            <a href="https://github.com/Ghost-cyber27">
+              <div class="integration-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                >
+                  <path
+                    d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"
+                  />
+                  <path d="M9 18c-4.51 2-5-2-7-2" />
+                </svg>
+              </div>
+            </a>
+            <div class="integration-name">GitHub</div>
+          </div>
+          <div class="integration-item">
+            <a href="https://x.com/drizzyleo4">
+              <div class="integration-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M18.9 2H22l-6.8 7.8L23.2 22h-6.3l-5-7.5L5.4 22H2.2l7.3-8.5L1.8 2h6.5l4.5 6.9L18.9 2z"
+                  />
+                </svg>
+              </div>
+            </a>
+            <div class="integration-name">X</div>
+          </div>
+          <div class="integration-item">
+            <div class="integration-icon">
+              <svg
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.5"
+              >
+                <rect x="2" y="3" width="20" height="14" rx="2" />
+                <path d="m22 5-10 7L2 5" />
+              </svg>
+            </div>
+            <div class="integration-name">Gmail</div>
+          </div>
+          <div class="integration-item">
+            <a href="https://www.tiktok.com/@user4335016817613">
+              <div class="integration-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M9 12a4 4 0 1 0 4 4V3c1 3 3 5 6 5" />
+                </svg>
+              </div>
+            </a>
+            <div class="integration-name">TikTok</div>
+          </div>
+          <div class="integration-item">
+            <a href="https://wa.me/2348143217945">
+              <div class="integration-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8A8.5 8.5 0 0 1 8.7 3.9a8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"
+                  />
+                  <path
+                    d="M9 9a1 1 0 0 1 1-1h.5l1 2.5-1 1a6 6 0 0 0 2.5 2.5l1-1L16.5 14v.5a1 1 0 0 1-1 1A8 8 0 0 1 9 9z"
+                  />
+                </svg>
+              </div>
+            </a>
+            <div class="integration-name">WhatsApp</div>
+          </div>
+          <div class="integration-item">
+            <a href="https://www.linkedin.com/in/isaac-lekwot-751856210">
+              <div class="integration-icon">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"
+                  />
+                  <rect x="2" y="9" width="4" height="12" />
+                  <circle cx="4" cy="4" r="2" />
+                </svg>
+              </div>
+            </a>
+            <div class="integration-name">LinkedIn</div>
+          </div>
+        </div>
+      </section>
+
+      <div class="silk-divider reveal"></div>
+
+      <!-- ═══ FAQ ═══ -->
+      <section class="section section-center" id="faq">
+        <p class="section-tag reveal">Frequently Asked</p>
+        <h2 class="section-title reveal reveal-d1">
+          Questions we hear <strong>most often</strong>
+        </h2>
+
+        <div class="faq-list reveal reveal-d2">
+          <div class="faq-controls">
+            <button class="faq-toggle-all" id="faqToggleAll">Expand All</button>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              How long do you take in developing a mobile app?<span
+                class="faq-icon"
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Depending on the scale of the mobile app, it takes at least
+                Two(2) weeks to a month for small scale app, while at least
+                Three(3) months for bigger scale mobile application.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              What does the vulnerabilty assessment entail?<span
+                class="faq-icon"
+              ></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Vulnerability Assessment covers everything from scanning systems
+                or networks to find vulnerabilities or weak spots that attackers
+                can use or exploit. We can also run test on source code to find
+                any bugs.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              In your service section, you said all fees were workmanship alone,
+              why?<span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                The reason is, in the aspect of mobile/web development alot of
+                things can be involved, from using a database (firebase,
+                supabase), using API (which are usually not free), hosting and
+                buying a domain name for your site. That is why only the
+                workmanship fee is listed, every other thing can be negotiated.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              How best can we contact you?<span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                You can contact us on all platforms listed above, however, we
+                prefer you contact us through our gmail:
+                division0nebiz@gmail.com.
+              </div>
+            </div>
+          </div>
+          <div class="faq-item">
+            <button class="faq-question">
+              Do you offer discount?<span class="faq-icon"></span>
+            </button>
+            <div class="faq-answer">
+              <div class="faq-answer-inner">
+                Yes we do on special occassions like holidays, prices can be
+                negotiated during this holidays and also it will be reflected on
+                our site when there is a discount for our services.
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ FOOTER CTA ═══ -->
+      <section class="footer-cta" id="cta">
+        <p class="section-tag reveal">Ready to Start</p>
+        <h2 class="section-title reveal reveal-d1">
+          Let us work together<br /><strong>To Accomplish Great Things</strong>
+        </h2>
+
+        <div class="footer-bar reveal reveal-d4" style="margin-top: 80px"></div>
+      </section>
+    </main>
+
+    <script src="templatemo-621-luminary-script.js"></script>
+  </body>
+</html>
